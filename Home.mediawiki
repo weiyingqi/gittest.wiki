@@ -1,0 +1,4 @@
+== 来试一下wiki ==
+Welcome to the gittest wiki!
+
+只要看看链接的建立 [[my_doc]]
